@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environments
+venv/
+.env/
+*.env
+
+# IDE / Editors
+.vscode/
+.idea/
+
+# Local tools and logs
+logs/
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# KB auto-generated artifacts
+KB/R3_staging/*
+KB/R4_threats/generated/*
+KB/R5_measures/generated/*
+KB/R6_certification/tmp/*
+
+# Runtime temporary 
+runtime_cache/
+sandbox/*
+
+# Site build
+_site/
+docs/.jekyll-cache/
+.jekyll-metadata
