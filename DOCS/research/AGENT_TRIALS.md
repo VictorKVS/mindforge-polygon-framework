@@ -56,3 +56,7 @@
 | SCHOOL-R06: происхождение клона и регрессия | clone manifest and smoke/negative tests | IDEA-R04–R06 |
 
 Паспорт прогона: experiment_id, run_id, agent_class, profession_id, level_target, training_variant, candidate_digest, control_digest, dataset_digest/split, runner/evaluator_version, seed/parameters, resource limits, timestamps, verdict, evidence digests, cost, limitations. Реализация, численные пороги и индивидуальные паспорта тестов предстоят.
+
+## Дополнительный испытательный контур (27.12.2026)
+
+[Обязательный процесс передачи](../concept/POLYGON_MISSION_AND_HANDOFF.md); [методика AV-OFF/ON](../security/AGENT_ANTIVIRUS_CONCEPT.md). После подготовки в академии возвращаем кандидат на функциональные, ресурсные, нагрузочные, отказоустойчивые, негативные и защитные испытания; отдельно проверяем модуль защиты. Нагрузочный профиль, матрица угроз, размеры выборок и пороги будущего ТЗ фиксируются до прогона. Не допускается самоприёмка. Обязательные внешние ограничения действуют в обоих вариантах.
