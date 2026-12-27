@@ -1,0 +1,16 @@
+# POLYGON-SCI-001 — Реестр научных и инженерных оснований
+
+[Главная](../../README.md) · [Ядро → продукт](../concept/CORE_TO_PRODUCT.md) · [A/B](AB_AND_MODERNIZATION.md)
+
+27.12.2026 · RESEARCH. Источники проверены по открытым страницам/аннотациям, не полный обзор и не квалификация. Используем собственные формулировки; оригиналы, лицензии и страницы необходимо проверить перед заимствованием кода или текста. Кандидатная практика не становится лучшей без сравнительного доказательства.
+
+| ID | Автор, источник, раздел | Предложение и почему | Альтернатива и проверка |
+|---|---|---|---|
+| SCI-01 | David L. Poole, Alan K. Mackworth, Artificial Intelligence: Foundations of Computational Agents, 3e, Cambridge 2023, [гл. 2](https://artint.info/3e/html/ArtInt3e.Ch2.html) | Модульное ядро и иерархическое управление разделяют реакцию/планирование; меняем компоненты не весь агент | Монолит или отдельные ядра; замер труда изменения, регрессий, latency |
+| SCI-02 | NIST/SEMATECH e-Handbook, [4.3.1 DOE](https://www.itl.nist.gov/div898/handbook/pmd/section3/pmd31.htm) | Сравнить одну изменяемую характеристику, фиксировать условия; меньше смешивающих факторов | Несистематические прогоны; оценить повторяемость и затраты |
+| SCI-03 | NIST, [парное сравнение](https://itl.nist.gov/div898/handbook/eda/section3/eda353.htm) | Использовать одинаковые задачи/блоки, измерять разность результатов; выбирать статистику по типу данных | Независимые наборы; оценить неопределённость, не применять t-test автоматически |
+| SCI-04 | Xiao Liu et al., AgentBench (2023), [arXiv:2308.03688](https://arxiv.org/abs/2308.03688) | Общий интерфейс и разные среды; выявляет ограничения за пределами одного сценария | Тест одного класса; проверить адаптацию, ресурсы, лицензии |
+| SCI-05 | AgentBoard (2024), [arXiv:2401.13178](https://arxiv.org/abs/2401.13178) | Измерять прогресс промежуточных шагов, а не только финальный PASS | Только конечный результат; проверить дополнительную диагностическую ценность |
+| SCI-06 | Guanzhi Wang et al., Voyager (2023), [arXiv:2305.16291](https://arxiv.org/abs/2305.16291) | Версионированная библиотека навыков, обратная связь; экономия повторного обучения — гипотеза | Без памяти/повторного использования; проверить удержание, перенос и стоимость; исходная среда Minecraft |
+
+Внутренние источники: [Agent Contract v1](https://github.com/VictorKVS/FATHER-Engineering-Competency-Lab/blob/fd021970cb5490c791f490ec52cc0ea87bfa4b86/services/father-controller/config/contracts/agent_contract_v1.json), [Agent Zoo implementation](https://github.com/VictorKVS/FATHER-Engineering-Competency-Lab/blob/fd021970cb5490c791f490ec52cc0ea87bfa4b86/services/father-controller/father/core/agent_zoo.py), [release manifest](https://github.com/VictorKVS/FATHER-Engineering-Competency-Lab/blob/fd021970cb5490c791f490ec52cc0ea87bfa4b86/services/father-controller/father/core/release_manifest.py), [IDEA-AGF-001](https://github.com/VictorKVS/FATHER_CODEX/blob/22621e142547a76fcadbe8f42bd2a8249b293f69/docs/ideas/IDEA_PLUS_FATHER_CORE_AGENT_FACTORY_SCALING_ECONOMICS_V1_RU.md). Наличие кода не доказывает его пригодность. Следующие книги для полной сверки: Russell/Norvig (AIMA), Wooldridge (MultiAgent Systems), Sutton/Barto (RL), Chip Huyen (AI Engineering). Проверка разделов, формул и экспериментальных результатов — отдельные паспорта.

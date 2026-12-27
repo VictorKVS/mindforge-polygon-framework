@@ -37,3 +37,7 @@
 [Границы ответственности и передача агента](DOCS/concept/POLYGON_MISSION_AND_HANDOFF.md) · [FATHER AI ANTIVIRUS — концепция](DOCS/security/AGENT_ANTIVIRUS_CONCEPT.md).
 
 Здесь создаём типовые испытательные агенты, принимаем их от ALINA и академии, испытываем нагрузку, надёжность, ИБ, сравниваем защиту и квалифицируем. Школа и ALINA остаются поставщиками кандидатов, учебных и знаниевых материалов; самостоятельные учебные программы относятся к академии. Защитный модуль — отдельный объект исследований, его работа ещё не подтверждена.
+
+## Ядро, агенты, продукты — этап инвентаризации
+
+[Жизненный цикл K0–P1](DOCS/concept/CORE_TO_PRODUCT.md) · [Реестр агентов](agents/README.md) · [Инвентаризация GitHub](DOCS/research/REPOSITORY_INVENTORY.md) · [Научные основания](DOCS/research/ENGINEERING_BASELINE.md) · [A/B и модернизация](DOCS/research/AB_AND_MODERNIZATION.md) · [Локальная рабочая копия](scripts/LOCAL_WORKSPACE.md).

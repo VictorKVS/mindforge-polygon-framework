@@ -1,0 +1,272 @@
+{
+  "schema_version": "0.1-draft",
+  "project": "FATHER-POLYGON-001",
+  "date": "2026-12-27",
+  "status": "RESEARCH",
+  "class_templates": [
+    {
+      "class_id": "A0",
+      "name": "Исполнитель",
+      "levels": "L1–L3",
+      "template_id": "POLYGON-A0-S0",
+      "runtime_status": "NOT_IMPLEMENTED",
+      "qualification": "NOT_PERFORMED",
+      "local_presence": "UNKNOWN",
+      "stages": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "class_id": "A1",
+      "name": "Ассистент",
+      "levels": "L2–L4",
+      "template_id": "POLYGON-A1-S0",
+      "runtime_status": "NOT_IMPLEMENTED",
+      "qualification": "NOT_PERFORMED",
+      "local_presence": "UNKNOWN",
+      "stages": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "class_id": "A2",
+      "name": "Специалист",
+      "levels": "L3–L4",
+      "template_id": "POLYGON-A2-S0",
+      "runtime_status": "NOT_IMPLEMENTED",
+      "qualification": "NOT_PERFORMED",
+      "local_presence": "UNKNOWN",
+      "stages": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "class_id": "A3",
+      "name": "Целеориентированный",
+      "levels": "L4–L5",
+      "template_id": "POLYGON-A3-S0",
+      "runtime_status": "NOT_IMPLEMENTED",
+      "qualification": "NOT_PERFORMED",
+      "local_presence": "UNKNOWN",
+      "stages": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "class_id": "A4",
+      "name": "Эксперт",
+      "levels": "L5–L6",
+      "template_id": "POLYGON-A4-S0",
+      "runtime_status": "NOT_IMPLEMENTED",
+      "qualification": "NOT_PERFORMED",
+      "local_presence": "UNKNOWN",
+      "stages": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "class_id": "A5",
+      "name": "Адаптивный",
+      "levels": "L5–L7",
+      "template_id": "POLYGON-A5-S0",
+      "runtime_status": "NOT_IMPLEMENTED",
+      "qualification": "NOT_PERFORMED",
+      "local_presence": "UNKNOWN",
+      "stages": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "class_id": "A6",
+      "name": "Исследователь",
+      "levels": "L6–L7",
+      "template_id": "POLYGON-A6-S0",
+      "runtime_status": "NOT_IMPLEMENTED",
+      "qualification": "NOT_PERFORMED",
+      "local_presence": "UNKNOWN",
+      "stages": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "class_id": "A7",
+      "name": "Координатор",
+      "levels": "L4–L7",
+      "template_id": "POLYGON-A7-S0",
+      "runtime_status": "NOT_IMPLEMENTED",
+      "qualification": "NOT_PERFORMED",
+      "local_presence": "UNKNOWN",
+      "stages": [
+        "S0",
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "existing_agent_zoo": {
+    "repository": "VictorKVS/FATHER-Engineering-Competency-Lab",
+    "commit": "fd021970cb5490c791f490ec52cc0ea87bfa4b86",
+    "path": "services/father-controller/config/agent_zoo.json",
+    "agents": [
+      {
+        "id": "father-general-agent",
+        "declared_status": "tested",
+        "manifest": "config/agents/father_general.json",
+        "role": "general",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-coder-agent",
+        "declared_status": "tested",
+        "manifest": "config/agents/father_coder.json",
+        "role": "coder",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-ib-agent",
+        "declared_status": "experimental",
+        "manifest": "config/agents/father_ib.json",
+        "role": "security-analyst",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-edge-agent",
+        "declared_status": "experimental",
+        "manifest": "config/agents/father_edge.json",
+        "role": "edge",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-lab-agent",
+        "declared_status": "experimental",
+        "manifest": "config/agents/father_lab.json",
+        "role": "lab",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-planner-agent",
+        "declared_status": "planned",
+        "manifest": null,
+        "role": "planner",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-researcher-agent",
+        "declared_status": "planned",
+        "manifest": null,
+        "role": "researcher",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-analyst-agent",
+        "declared_status": "planned",
+        "manifest": null,
+        "role": "analyst",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-critic-agent",
+        "declared_status": "planned",
+        "manifest": null,
+        "role": "critic",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-synthesizer-agent",
+        "declared_status": "planned",
+        "manifest": null,
+        "role": "synthesizer",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-architect-agent",
+        "declared_status": "planned",
+        "manifest": null,
+        "role": "architect",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-devops-agent",
+        "declared_status": "planned",
+        "manifest": null,
+        "role": "devops",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-devsecops-agent",
+        "declared_status": "planned",
+        "manifest": null,
+        "role": "devsecops",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-evaluator-agent",
+        "declared_status": "planned",
+        "manifest": null,
+        "role": "evaluator",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      },
+      {
+        "id": "father-story-agent",
+        "declared_status": "experimental",
+        "manifest": "config/agents/father_story.json",
+        "role": "creative-writer",
+        "qualification": "NOT_VERIFIED",
+        "local_presence": "UNKNOWN"
+      }
+    ]
+  },
+  "control": [
+    {
+      "id": "ZERO-01",
+      "status": "PROPOSED",
+      "qualification": "NOT_PERFORMED"
+    },
+    {
+      "id": "ZERO-02",
+      "status": "PROPOSED",
+      "qualification": "NOT_PERFORMED"
+    },
+    {
+      "id": "ZERO-03",
+      "status": "PROPOSED",
+      "qualification": "NOT_PERFORMED"
+    }
+  ]
+}
