@@ -41,3 +41,7 @@
 ## Ядро, агенты, продукты — этап инвентаризации
 
 [Жизненный цикл K0–P1](DOCS/concept/CORE_TO_PRODUCT.md) · [Реестр агентов](agents/README.md) · [Инвентаризация GitHub](DOCS/research/REPOSITORY_INVENTORY.md) · [Научные основания](DOCS/research/ENGINEERING_BASELINE.md) · [A/B и модернизация](DOCS/research/AB_AND_MODERNIZATION.md) · [Локальная рабочая копия](scripts/LOCAL_WORKSPACE.md).
+
+## Учебная лаборатория архитектуры агентов
+
+[Глава 2 — проектирование агента от A до Я](DOCS/education/CH02_DESIGN.md) · [Python, тесты, запуск](education/ch02/README.md) · [Дневник проектирования](DOCS/diaries/CH02_DESIGN_DIARY.md). Самостоятельный учебный PoC, не замена промышленному ядру.
