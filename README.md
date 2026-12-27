@@ -13,6 +13,10 @@
 | [00 — Паспорт идеи](DOCS/concept/IDEA_CONTRACT.md) | Черновик на рассмотрение |
 | [01 — Программа исследований](DOCS/research/Research_Agenda.md) | Проект |
 | [01 — Внутренние кандидаты повторного использования](DOCS/research/INTERNAL_SCOUT_REGISTER.md) | Предварительная проверка документации |
+| [Школа и классы A0–A7](DOCS/concept/AGENT_SCHOOL_CONTOUR.md) | Проект расширения идеи |
+| [Программа испытаний классов](DOCS/research/AGENT_TRIALS.md) | Проект методики |
+| [Планирование и клонирование](DOCS/concept/AGENT_LIFECYCLE.md) | Проект жизненного цикла |
+| [Экономический блок основной ветки](https://github.com/VictorKVS/mindforge-polygon-framework/tree/a70389088db7a9912c7be0006835ff5f4bb3625a/docs/economics) | Существующие проектные материалы |
 | [Реестр рисков](GOV/RISK_REGISTER.md) | Начальный |
 | [Дорожная карта](ROADMAP/ROADMAP.md) | Проект стадий |
 | [Дневник архитектора](DOCS/diaries/ARCHITECT_DIARY.md) | Запись 001 |
@@ -25,3 +29,5 @@
 [IDEA+](https://github.com/VictorKVS/FATHER_CODEX/blob/22621e142547a76fcadbe8f42bd2a8249b293f69/docs/protocols/FATHER_IDEA_PLUS_PROTOCOL_V1.md) и [Cost Engineering](https://github.com/VictorKVS/FATHER_CODEX/blob/22621e142547a76fcadbe8f42bd2a8249b293f69/docs/protocols/FATHER_COST_ENGINEERING_PROTOCOL_V1.md) используются как документированные, но ещё не квалифицированные протоколы FATHER. Исследования и повторное использование предшествуют проектированию, разработке и независимым испытаниям. Платные услуги не подключаем без согласования. Данные и тестовые воздействия — синтетические и разрешённые; никаких производственных подключений и реальных вредоносных образцов в MVP.
 
 Следующий шаг: WORLD_SCOUT и углублённый INTERNAL_SCOUT, затем сравнение вариантов, экономика и решение о допустимом объёме PoC.
+
+Обновление 27.12.2026: школа использует тот же испытательный контур; ZERO-01 сохраняет первоначальный смысл ZERO AGENT. Планирование и клонирование — проектное расширение, не реализованные функции.
