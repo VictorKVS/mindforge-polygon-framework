@@ -45,3 +45,5 @@
 ## Учебная лаборатория архитектуры агентов
 
 [Глава 2 — проектирование агента от A до Я](DOCS/education/CH02_DESIGN.md) · [Python, тесты, запуск](education/ch02/README.md) · [Дневник проектирования](DOCS/diaries/CH02_DESIGN_DIARY.md). Самостоятельный учебный PoC, не замена промышленному ядру.
+
+Первый учебный агент A0: [паспорт, системный контекст и схемы POLYGON-A0-EDU-001](DOCS/education/AGENT_A0_001_PASSPORT.md).
